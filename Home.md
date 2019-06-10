@@ -16,18 +16,18 @@ Timetable:
 | 13:30         | Standup       |    
 | 16:45         | Retrospective | 
 
-* Setup a ticketing system on github
+* Set up a ticketing system on github
 * Investigate CICD tools and choose one
 * Agree on a tech-stack
 
 
 #### Reflections
 As a a group, we quickly agreed on the features of the app, the MVP, and the route we would take to get there. By 12:00 we:
-- agreed on the features (weather, appointments, travel)
-- agreed on MVP (weather)
-- mocked out what the homepage of the app would look like (3 tiles - 1 tile per feature)
-- estimated how long it would take for each feature (complete 3 features by Friday, allowing 1 day as a cushion)
-- agreed to look into the following for week 2: push notifications and writing a script that will be read aloud by siri/alexa
+- Agreed on the features (weather, appointments, travel)
+- Agreed on MVP (weather)
+- Mocked out what the homepage of the app would look like (3 tiles - 1 tile per feature)
+- Estimated how long it would take for each feature (complete 3 features by Friday, allowing 1 day as a cushion)
+- Agreed to look into the following for week 2: push notifications and writing a script that will be read aloud by siri/alexa
 
 
 ---
@@ -36,23 +36,34 @@ As a a group, we quickly agreed on the features of the app, the MVP, and the rou
 
 Having spent all morning and afternoon in close proximity to one another we decided that there was no need for an afternoon standup. We were all clear on what to do:
 
-* one pair work on setting up a project that displayed "Hello World" on a phone, using SWIFT
-* one pair work on setting up a project that displayed "Hello World" on a phone, using React-Native.js
+* One pair work on setting up a project that displayed "Hello World" on a phone, using SWIFT
+* One pair work on setting up a project that displayed "Hello World" on a phone, using React-Native.js
+
+---
 
 #### Retrospective
 
-By 15:30, we had decided upon react-native for the following reasons:
+The afternoon ran very successfully. By 15:30, we had decided upon react-native for the following reasons:
 
-- our familiarity with JS, therefore making it easier to learn react-native over SWIFT
-- we have an android user on the team - therefore wanted to be inclusive by using a cross-platform language
-- fewer tools - no need for external simulator (e.g. Xcode) (when using Expo Quickstart CLI)
-- quick (and easy) set-up
-- good documentation
-- the skills acquired in react-native can be applied to web dev (using react)
-- its application across industry
+- Our familiarity with JS, therefore making it easier to learn react-native over SWIFT
+- We have an android user on the team - therefore wanted to be inclusive by using a cross-platform language
+- Fewer tools - no need for external simulator (e.g. Xcode) (when using Expo Quickstart CLI)
+- Quick (and easy) set-up
+- Good documentation
+- The skills acquired in react-native can be applied to web dev (using react)
+- Its application across industry
 
 Interestingly, running [npm install -g expo-cli](https://facebook.github.io/react-native/docs/getting-started.html) prompted an error on 2/4 of our machines. The error was: `npm ERR! Error: EACCES: permission denied, access '/usr/local/lib/node_modules'`.
 
 Some investigation eluded to the fact that the users who were getting errors needed to [change the ownership](https://stackoverflow.com/questions/45520853/permission-denied-when-installing-npm-module) of the node_modules directory.
+
+Set up tools to investigate (and apply) on Tuesday morning:
+- Continuous integration
+- Continuous deployment
+- Linter
+- Test coverage
+
+Other things to investigate:
+- Weather API
 
 ---
