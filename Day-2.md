@@ -1,13 +1,13 @@
 Day 2
 
-####0930 Stand up 
+#### 0930 Stand up 
 
 Consisted of assessing our priorities, quickly decided on:
 
--_Set up continuous integration/continuous deployment_ - Hannah & Ayelisha 
--_Set up Jest and/or Enzyme + test coverage_ Alasdair & Max
+-_Set up continuous integration/continuous deployment_ #### Hannah & Ayelisha 
+-_Set up Jest and/or Enzyme + test coverage_ #### Alasdair & Max
 
-####Outcome
+#### Outcome
 
 No problems were incurred during the setup of Travis, and Ayelisha deployed the app on expo's own platform, which upon being updated, consists of a QR code linking a potential client to the latest version (expo app required).
 
@@ -18,17 +18,17 @@ It transpired that Enzyme is a testing _utility_, not a framework. We felt Enzym
 
 ---
 
-####1330 reflection
+#### 1330 reflection
 
 We reconvened to assess progress on the morning's jobs and decided on the next:
 
--_Continue working on the OpenWeather API data: pull data in, specify relevant fields and format/style on screen_ Ayelisha & Hannah 
+-_Continue working on the OpenWeather API data: pull data in, specify relevant fields and format/style on screen_ #### Ayelisha & Hannah 
 
--_Use the CityMapper API to render a journey time_ Max
+-_Use the CityMapper API to render a journey time_ #### Max
 
--_Use the native calendar API (provided by Expo as module) to access the phone's calendar data_ Alasdair
+-_Use the native calendar API (provided by Expo as module) to access the phone's calendar data_ #### Alasdair
 
-####Outcome
+#### Outcome
 
 - App now displays weather by temperature, time and related weather symbol.
 - CityMapper API successfully implemented and displaying a demo journey.
@@ -37,7 +37,7 @@ We reconvened to assess progress on the morning's jobs and decided on the next:
 --- 
 
 
-####1645 Retro/To-do list for Day 3
+#### 1645 Retro/To-do list for Day 3
 
 - Create conditional 'Jarvis' advice based on weather (what to wear?) (for MVP)
 - Splash screen (for MVP?) 
