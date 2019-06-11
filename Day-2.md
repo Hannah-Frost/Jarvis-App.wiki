@@ -5,9 +5,10 @@ Day 2
 Consisted of assessing our priorities, quickly decided on:
 
 -_Set up continuous integration/continuous deployment_ 
-Hannah & Ayelisha 
+*Hannah & Ayelisha* 
+
 -_Set up Jest and/or Enzyme + test coverage_ 
-Alasdair & Max
+##### Alasdair & Max
 
 #### Outcome
 
