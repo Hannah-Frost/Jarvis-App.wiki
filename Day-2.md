@@ -4,8 +4,10 @@ Day 2
 
 Consisted of assessing our priorities, quickly decided on:
 
--_Set up continuous integration/continuous deployment_ #### Hannah & Ayelisha 
--_Set up Jest and/or Enzyme + test coverage_ #### Alasdair & Max
+-_Set up continuous integration/continuous deployment_ 
+Hannah & Ayelisha 
+-_Set up Jest and/or Enzyme + test coverage_ 
+Alasdair & Max
 
 #### Outcome
 
@@ -22,11 +24,14 @@ It transpired that Enzyme is a testing _utility_, not a framework. We felt Enzym
 
 We reconvened to assess progress on the morning's jobs and decided on the next:
 
--_Continue working on the OpenWeather API data: pull data in, specify relevant fields and format/style on screen_ #### Ayelisha & Hannah 
+-_Continue working on the OpenWeather API data: pull data in, specify relevant fields and format/style on screen_
+Ayelisha & Hannah 
 
--_Use the CityMapper API to render a journey time_ #### Max
+-_Use the CityMapper API to render a journey time_ 
+Max
 
--_Use the native calendar API (provided by Expo as module) to access the phone's calendar data_ #### Alasdair
+-_Use the native calendar API (provided by Expo as module) to access the phone's calendar data_ 
+Alasdair
 
 #### Outcome
 
