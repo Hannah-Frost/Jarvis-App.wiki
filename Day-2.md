@@ -8,7 +8,7 @@ Consisted of assessing our priorities, quickly decided on:
 *Hannah & Ayelisha* 
 
 -_Set up Jest and/or Enzyme + test coverage_ 
-##### Alasdair & Max
+#### Alasdair & Max
 
 #### Outcome
 
