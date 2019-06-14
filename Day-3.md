@@ -35,3 +35,5 @@ In the afternoon we will therefore be working on:
 ---
 
 **Retrospective**
+
+Ultimately we have made great progress with our goals today. However, we did not have time to focus on testing with Jest, so will therefore aim to do this tomorrow.
