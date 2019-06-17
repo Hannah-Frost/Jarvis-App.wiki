@@ -1,4 +1,4 @@
-### 0930 stand-up
+#### 0930 stand-up
 
 Decided on the morning's job tickets: 
 
@@ -19,13 +19,13 @@ https://docs.expo.io/versions/latest/react-native/picker/
 
 ---
 
-1330 
+#### 1330 
 
 MERGE TO DEVELOP
 
 ---
 
-1415 Team discussion
+#### 1415 Team discussion
 
 Led to the following pm jobs:
 
