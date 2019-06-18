@@ -4,13 +4,16 @@ Our aim today is to link local storage to our app so we have the ability to save
 
 For the morning, the tasks will be as follows:
 
-Alasdair: Continue work on calendar.
+**Alasdair:** Continue work on calendar.
 
-Ayelisha & Hannah: Understand and implement local storage.
+**Ayelisha & Hannah:** Understand and implement local storage.
 
 ---
 
-**00:00 Stand Up**
+**1:30 Stand Up**
+
+We have separated the Home and Settings screen into separate files in order to prepare for the local storage, as this will avoid future large-scale refactoring.
+
 
 ---
 
