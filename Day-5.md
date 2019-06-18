@@ -27,7 +27,7 @@
     - destination (currently hard-coded)
     - travel time
 
-Plan for rest of day =>
+**Plan for rest of day**
 - merge weather feature onto development branch
 - merge travel time feature onto development branch
 - update transcript to read out travel time 
@@ -90,34 +90,34 @@ Overcame this by articulating the problem concisely to cohort member and them po
 
 SOLUTION
 
-constructor() {
-    super()
-    this.getLocationAsync = this.getLocationAsync.bind(this)
-    this.getDestinationAsync = this.getDestinationAsync.bind(this)
-    this.getTravelTimeAsync = this.getTravelTimeAsync.bind(this)
-    this.state = {
-      currentLocation: null,
-      destination: null,
-      errorMessage: null, 
-      dataSource: null
-    };
-  }
+`constructor() {`
+    `super()`
+    `this.getLocationAsync = this.getLocationAsync.bind(this)`
+    `this.getDestinationAsync = this.getDestinationAsync.bind(this)`
+    `this.getTravelTimeAsync = this.getTravelTimeAsync.bind(this)`
+    `this.state = {`
+      `currentLocation: null,`
+      `destination: null,`
+      `errorMessage: null, `
+      `dataSource: null`
+    `};`
+  `}`
 
 
 
-  componentDidMount() {
-    // NB below async = gamble! fix if possible. 
-    this.getDestinationAsync().then(() => {;
-      this.getLocationAsync().then(() => {
-        this.getTravelTimeAsync(
-          this.state.currentCoords.lat,
-          this.state.currentCoords.long,
-          this.state.destinationCoords.lat,
-          this.state.destinationCoords.long
-        );
-      });
-    });
-  }
+  `componentDidMount() {`
+    `// NB below async = gamble! fix if possible. `
+    `this.getDestinationAsync().then(() => {;`
+      `this.getLocationAsync().then(() => {`
+        `this.getTravelTimeAsync(`
+          `this.state.currentCoords.lat,`
+          `this.state.currentCoords.long,`
+          `this.state.destinationCoords.lat,`
+          `this.state.destinationCoords.long`
+        `);`
+      `});`
+    `});`
+  `}`
 
 
 
