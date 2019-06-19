@@ -12,9 +12,18 @@ For the morning, the tasks will be as follows:
 
 **1:30 Stand Up**
 
-We have separated the Home and Settings screen into separate files in order to prepare for the local storage, as this will avoid future large-scale refactoring.
+We have separated the Home and Settings screen into separate files in order to prepare for the local storage, as this will avoid future large-scale refactoring. 
 
+**Ayelisha & Hannah:** With Async Storage we were having an issue with storing and retrieving multiple items at a time, however retrieving and and storing one at a time seems to work, so as this is a time-sensitive issue we will be doing this from now on. 
+
+[Expo docs on async storage.](https://docs.expo.io/versions/latest/react-native/asyncstorage/)
+
+**Alasdair:** Passing object from child to parent was difficult, specifically getting the assets of an object into the parent. This was resolved by using a conditional check, which checks that the object exists before rendering:
+
+`${this.state.eventDetails && this.state.eventDetails.eventTitle}`.
 
 ---
 
 **Retrospective**
+
+Async storage is now set up and will save the user's name. We will be aiming to save both destination and speed rate of speech as well. Calendar is able to retrieve information and display the user's next appointment.
