@@ -10,7 +10,7 @@ The difficulty with this task was the passing of data from child up to parent co
 
 This was solved by passing a new prop 'post code' (from within the state of App.js) as an argument to the getDestination function in the TravelTime component. The challenge lay in controlling the order of events, and was overcome by changing the existing componentDidUpdate function to a custom one, and calling it in componentDid_Update_. This was achieved before lunch.
 
-**Hannah** - Set up react navigate to add a new screen for settings page
+**Hannah** - _Set up react navigate to add a new screen for settings page_
 
 After some trouble with set up (the project not being able to identify the presence of the in-built 'React Navigation'), a fresh install and following the docs fixed the problem - https://reactnavigation.org/docs/en/hello-react-navigation.html
 
